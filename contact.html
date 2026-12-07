@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ec">
+  <meta name="description" content="Contact JB Student Village in Rocky's Drift, Msholozi, Mbombela. Get in touch with residence manager Katekani Mthisi.">
+  <title>Contact JB Student Village | Residence Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="./theme.js"></script>
+  <style>
+    :root {
+      --ink: #29211c;
+      --muted: #71635a;
+      --paper: #f6f2ec;
+      --white: #fffdfa;
+      --accent: #963f1b;
+      --accent-dark: #703015;
+      --amber: #b8814b;
+      --line: #dfd6cc;
+      --surface: #ece5dc;
+      --button-border: #a99a8e;
+      --footer: #241a15;
+      --footer-muted: #c4b5aa;
+      --whatsapp: #16784b;
+      --logo-blend: multiply;
+      --logo-filter: none;
+      --sans: "Jost", Aptos, "Segoe UI", sans-serif;
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --ink: #f5eee8;
+      --muted: #c3b4a9;
+      --paper: #201a16;
+      --white: #2b231e;
+      --accent: #e18b55;
+      --accent-dark: #c16c37;
+      --amber: #d6a36f;
+      --line: #493a31;
+      --surface: #302720;
+      --button-border: #806b5c;
+      --footer: #15100d;
+      --footer-muted: #c3b4a9;
+      --whatsapp: #69d393;
+      --logo-blend: screen;
+      --logo-filter: invert(1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root[data-theme="system"] {
+        color-scheme: dark;
+        --ink: #f5eee8;
+        --muted: #c3b4a9;
+        --paper: #201a16;
+        --white: #2b231e;
+        --accent: #e18b55;
+        --accent-dark: #c16c37;
+        --amber: #d6a36f;
+        --line: #493a31;
+        --surface: #302720;
+        --button-border: #806b5c;
+        --footer: #15100d;
+        --footer-muted: #c3b4a9;
+        --whatsapp: #69d393;
+        --logo-blend: screen;
+        --logo-filter: invert(1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body { 
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+    margin: 0; 
+    background: var(--paper); 
+    color: var(--ink); 
+    font: 16px/1.65 var(--sans); 
+    -webkit-font-smoothing: antialiased; 
+    }
+
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .topline { height: 7px; background: linear-gradient(90deg, var(--accent) 0 72%, var(--amber) 72%); }
+    header { background: var(--paper); }
+    .nav { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
+    .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; }
+    .brand img { width: 66px; height: 66px; object-fit: contain; mix-blend-mode: var(--logo-blend); filter: var(--logo-filter); }
+    .brand-name { font-size: 15px; font-weight: 700; line-height: 1.15; }
+    .brand-name span { display: block; margin-top: 5px; color: var(--muted); font-size: 11px; font-weight: 500; }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 13px; font-weight: 600; }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--accent); }
+    .appearance { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 11px; }
+    .appearance select { min-height: 38px; padding: 0 9px; border: 1px solid var(--button-border); background: var(--white); color: var(--ink); font: inherit; }
+    main { flex: 1; }
+    .contact-intro { padding: 58px 0 30px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: 11px; font-weight: 700; text-transform: uppercase; }
+    .eyebrow:before { content: ""; width: 24px; height: 2px; background: var(--amber); }
+    h1 { max-width: 700px; margin: 12px 0 10px; font-size: 52px; font-weight: 700; line-height: 1.1; }
+    .intro-copy { max-width: 600px; margin: 0; color: var(--muted); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; padding: 18px 0 78px; }
+    .contact-panel { padding: 28px; border: 1px solid var(--line); background: var(--white); }
+    .contact-panel h2 { margin: 0 0 21px; font-size: 23px; font-weight: 600; line-height: 1.2; }
+    .manager { display: flex; align-items: flex-start; gap: 17px; }
+    .manager-mark { width: 48px; height: 48px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 50%; background: var(--surface); color: var(--accent); font-size: 17px; font-weight: 700; }
+    .manager-name { display: block; font-size: 18px; font-weight: 700; }
+    .manager-role { margin: 1px 0 15px; color: var(--muted); font-size: 12px; }
+    .phone-link { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: 17px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .whatsapp-link { min-height: 46px; display: inline-flex; align-items: center; gap: 9px; margin-top: 12px; padding: 0 15px; border: 1px solid var(--whatsapp); color: var(--whatsapp); font-size: 13px; font-weight: 700; text-decoration: none; transition: background .2s, color .2s; }
+    .whatsapp-link:hover { background: var(--whatsapp); color: #fff; }
+    .contact-detail { margin-top: 21px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .contact-detail strong { display: block; font-size: 13px; }
+    .contact-detail p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+    .social-links { display: grid; gap: 10px; }
+    .social-link { min-height: 50px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 15px; border: 1px solid var(--line); background: var(--paper); text-decoration: none; font-size: 14px; font-weight: 600; transition: border-color .2s, color .2s, transform .2s; }
+    .social-link:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+    .social-link span:last-child { color: var(--accent); font-size: 19px; }
+    .social-caption { margin: 15px 0 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    footer { padding: 25px 0; background: var(--footer); color: #fff; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-brand { font-size: 12px; font-weight: 700; }
+    .footer-location { margin: 0; color: var(--footer-muted); font-size: 11px; }
+    .footer-home { color: var(--footer-muted); font-size: 11px; text-decoration: none; }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 34px, 560px); }
+      .nav { min-height: 74px; }
+      .brand img { width: 52px; height: 52px; }
+      .nav-links { gap: 14px; font-size: 12px; }
+      .appearance span { display: none; }
+      .contact-intro { padding-top: 43px; }
+      h1 { font-size: 39px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 14px; padding-bottom: 54px; }
+      .contact-panel { padding: 22px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 8px; }
+    }
+    @media (max-width: 400px) {
+      .brand { gap: 8px; }
+      .brand-name { font-size: 12px; }
+      .brand-name span { font-size: 9px; }
+      .nav-links { gap: 10px; }
+      .appearance select { max-width: 93px; padding: 0 4px; font-size: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./" aria-label="JB Student Village home">
+        <img src="./residence-logo.jpeg" alt="JB Student Village logo">
+        <span class="brand-name">JB STUDENT VILLAGE<span>YOUR PLACE TO BELONG</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="./#about">About</a>
+        <a href="./">Home</a>
+        <label class="appearance" for="theme-select"><span>Appearance</span><select id="theme-select" aria-label="Color appearance"><option value="system">Device</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap contact-intro">
+      <span class="eyebrow">We're here to help</span>
+      <h1>Contact JB Student Village</h1>
+      <p class="intro-copy">Speak with the residence manager about applications, residence availability, or life at JB Student Village.</p>
+    </section>
+    <section class="wrap contact-grid" aria-label="Residence contact information">
+      <article class="contact-panel">
+        <h2>Residence manager</h2>
+        <div class="manager">
+          <div class="manager-mark" aria-hidden="true">KM</div>
+          <div>
+            <strong class="manager-name">Katekani Mthisi</strong>
+            <p class="manager-role">Residence Manager</p>
+            <a class="phone-link" href="tel:+27762150532"><span aria-hidden="true">&#9742;</span>076 215 0532</a>
+            <div><a class="whatsapp-link" href="https://wa.me/27762150532?text=Hi%20Katekani%2C%20I%27m%20enquiring%20about%20JB%20Student%20Village%20accommodation%20applications." target="_blank" rel="noopener noreferrer"><span aria-hidden="true">&#8599;</span>Message on WhatsApp</a></div>
+          </div>
+        </div>
+        <div class="contact-detail"><strong>Residence location</strong><p>Rocky's Drift, Msholozi<br>Mbombela (Nelspruit), Mpumalanga</p></div>
+      </article>
+      <article class="contact-panel">
+        <h2>Connect with JB</h2>
+        <div class="social-links">
+          <a class="social-link" href="https://www.facebook.com/share/1DswbqpGCa/" target="_blank" rel="noopener noreferrer"><span>Facebook</span><span aria-hidden="true">&#8599;</span></a>
+          <a class="social-link" href="https://www.tiktok.com/search?q=JB%20Student%20Village" target="_blank" rel="noopener noreferrer"><span>TikTok</span><span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <p class="social-caption">These links search each platform for JB Student Village. Share the official profile URLs to replace them with direct links.</p>
+      </article>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span class="footer-brand">JB STUDENT VILLAGE</span><p class="footer-location">Rocky's Drift, Msholozi · Mbombela, Mpumalanga</p><a class="footer-home" href="./">Back to home</a></div></footer>
+  <script src="./contact.js" defer></script>
+</body>
+</html>
